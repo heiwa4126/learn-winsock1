@@ -1,14 +1,16 @@
 {
 	"name": "winsock1-client",
-	"private": true,
 	"version": "0.0.0",
+	"private": true,
 	"type": "module",
 	"scripts": {
 		"dev": "vite",
 		"build": "tsc -b && vite build",
 		"preview": "vite preview",
-		"format": "biome format . --write && dprint fmt",
-		"check": "biome check . --write && dprint check"
+		"format": "bun fmt",
+		"check": "bun fmt && bun check --no-script",
+		"lint": "bun check --no-script",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"react": "^18.3.1",
